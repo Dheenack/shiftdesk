@@ -1,0 +1,22 @@
+21
+add T asha 82
+ADD F dev 80
+ADD T meena 75
+ADD T ravi 90
+ADD T kiran 105
+ADD T asha 60
+ADD X lee 50
+UPDATE meena 85
+TOP 3
+SeARCH 85
+SEARCH 86
+GROUPS
+PAIR 175
+DUPES
+STATS
+REQUEST ravi
+REQUEST dev
+REVIEW
+UNDO
+CODE ravi
+LOG
